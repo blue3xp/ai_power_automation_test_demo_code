@@ -1,0 +1,17 @@
+{
+  "name": "ai-testing-cucumber-playwright-demo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:zh": "cucumber-js --tags @zh",
+    "test:en": "cucumber-js --tags @en",
+    "app": "node app/server.mjs"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "playwright": "^1.58.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
